@@ -36,7 +36,7 @@ proxmox-portable-lab/
 ### Passo 1: Clonar o repositório e acessar a pasta no VS Code ou terminal
 
 ```bash
-git clone https://github.com/SEU-USUARIO/proxmox-portable-lab.git
+git clone https://github.com/Lucas-Toledo8/proxmox-portable-lab.git
 cd proxmox-portable-lab
 ```
 
